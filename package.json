@@ -1,0 +1,12 @@
+{
+	"name": "phaser-multiplayer-server",
+	"version": "1.0.0",
+	"type": "module",
+	"scripts": {
+		"start": "node server.js"
+	},
+	"dependencies": {
+    "colyseus": "^0.15.0",
+    "@colyseus/schema": "^2.0.0"
+  }
+}
